@@ -1,0 +1,5 @@
+venv/
+.env
+__pycache__
+22.env
+.pytest_cache
